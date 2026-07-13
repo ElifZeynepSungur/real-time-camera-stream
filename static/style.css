@@ -1,0 +1,157 @@
+body{
+    margin:0;
+    background:#1e1e1e;
+    color:white;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+.container{
+
+    width:95%;
+    margin:auto;
+
+}
+
+h1{
+
+    text-align:center;
+    margin:25px 0 35px;
+
+}
+
+.dashboard{
+
+    display:flex;
+
+    gap:30px;
+
+    align-items:flex-start;
+
+}
+
+.camera-box{
+
+    flex:1;
+
+    background:#2d2d2d;
+
+    border-radius:15px;
+
+    padding:20px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+.camera-box img{
+
+    width:100%;
+
+    max-width:1100px;
+
+    border-radius:10px;
+
+}
+
+.cards{
+
+    width:250px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:20px;
+
+}
+
+.card{
+
+    background:#2d2d2d;
+
+    border-radius:12px;
+
+    padding:20px;
+
+    text-align:center;
+
+    box-shadow:0 0 10px rgba(0,0,0,.3);
+
+}
+
+.card h3{
+
+    margin:0 0 15px;
+
+}
+
+.card p{
+
+    font-size:30px;
+
+    margin:0;
+
+}
+
+/* Telefon görünümü */
+
+/* TELEFON */
+/* ================= TELEFON ================= */
+
+@media only screen and (max-width: 900px){
+
+    .dashboard{
+        display:flex !important;
+        flex-direction:column !important;
+        align-items:stretch !important;
+    }
+
+    .camera-box{
+
+    flex:1;
+    width:100%;
+    min-width:0;
+
+    background:#2d2d2d;
+    border-radius:15px;
+    padding:20px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+    .camera-box img{
+
+    width:100%;
+    height:auto;
+    object-fit:contain;
+
+    max-width:1100px;
+    border-radius:10px;
+}
+
+    .cards{
+        order:2 !important;
+        width:100% !important;
+
+        display:grid !important;
+        grid-template-columns:repeat(2,1fr) !important;
+
+        gap:12px !important;
+    }
+
+    .card{
+        width:100% !important;
+        box-sizing:border-box;
+    }
+
+    h1{
+        font-size:28px !important;
+    }
+
+}
